@@ -1,0 +1,17 @@
+# ============================================================
+# 이 파일을 복사해서 terraform.tfvars 로 저장 후 값을 채우세요.
+# cp terraform.tfvars.example terraform.tfvars
+#
+# terraform.tfvars 는 .gitignore 처리되어 커밋되지 않습니다.
+# ============================================================
+
+# AWS 설정 (기본값 그대로 사용해도 됩니다)
+aws_region  = "ap-northeast-2"
+aws_profile = "default"
+
+# RDS 식별자 (콘솔에 표시되는 이름 - 원하는 이름으로 변경)
+db_identifier = "bari"
+
+# DB 인증 정보 (반드시 변경!)
+db_username = "bari"
+db_password = ""

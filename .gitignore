@@ -1,0 +1,23 @@
+# Terraform 상태 파일 (AWS 리소스 정보 포함 - 절대 커밋 금지)
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# 실제 민감 정보가 담긴 변수 파일 (절대 커밋 금지)
+terraform.tfvars
+*.tfvars
+!*.tfvars.example
+
+# Discord Webhook URL 등 환경변수 (절대 커밋 금지)
+.env
+!.env.example
+
+# 기타
+.DS_Store
+*.log
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
